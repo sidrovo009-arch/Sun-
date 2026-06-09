@@ -1,0 +1,6 @@
+{
+  "name": "Carta con Girasoles para Ti 🌻",
+  "description": "Una hermosa carta de amor interactiva con girasoles, fotos flotantes de gatitos y un contador, que se sincroniza globalmente cuando su destinatario confirma su asistencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

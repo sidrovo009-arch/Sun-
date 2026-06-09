@@ -1,0 +1,31 @@
+{
+  "entities": {
+    "Confirmation": {
+      "title": "Confirmation",
+      "description": "El estado de confirmación global para la carta interactiva.",
+      "type": "object",
+      "properties": {
+        "confirmed": {
+          "type": "boolean",
+          "description": "Si la persona ha confirmado que 'ahí estará'."
+        },
+        "confirmedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "La fecha y hora en que se confirmó."
+        },
+        "name": {
+          "type": "string",
+          "description": "El nombre de la persona que confirmó."
+        }
+      },
+      "required": ["confirmed", "confirmedAt"]
+    }
+  },
+  "firestore": {
+    "confirmations/{docId}": {
+      "schema": "Confirmation",
+      "description": "Colección que almacena el estado de confirmación global de la carta."
+    }
+  }
+}
